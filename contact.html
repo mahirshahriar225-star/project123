@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Md. Mahir Shahriar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><strong>MAHIR.</strong></div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button onclick="toggleTheme()" class="btn">🌓 Theme</button>
+    </nav>
+
+    <main class="container" style="max-width: 600px;">
+        <h1>Get In Touch</h1>
+        <div style="margin-bottom: 30px;">
+            <p>📧 Email: mahirshahriar225@gmail.com</p>
+            <p>📞 Phone: 01332423131</p>
+            <p>🌐 FB: <a href="https://facebook.com/mahir.shahriar" style="color: white;">facebook.com/mahir.shahriar</a></p>
+        </div>
+
+        <form id="contact-form" style="display: flex; flex-direction: column; gap: 15px;">
+            <input type="text" id="name" placeholder="Your Name" required 
+                   style="padding: 12px; border-radius: 10px; border: none; background: rgba(255,255,255,0.1); color: white;">
+            
+            <input type="email" id="email" placeholder="Your Email" required 
+                   style="padding: 12px; border-radius: 10px; border: none; background: rgba(255,255,255,0.1); color: white;">
+            
+            <textarea id="message" rows="5" placeholder="Your Message" required 
+                      style="padding: 12px; border-radius: 10px; border: none; background: rgba(255,255,255,0.1); color: white;"></textarea>
+            
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

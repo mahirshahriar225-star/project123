@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects | Md. Mahir Shahriar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><strong>MAHIR.</strong></div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button onclick="toggleTheme()" class="btn"><i class="fas fa-moon"></i></button>
+    </nav>
+
+    <main class="container">
+        <h1><i class="fas fa-project-diagram"></i> Engineering Portfolio</h1>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 20px;">
+            
+            <div class="card">
+                <i class="fas fa-satellite-dish" style="font-size: 2rem; color: var(--primary);"></i>
+                <h3 style="margin-top: 15px;">Smart Telemetry Hub</h3>
+                <p>Designed a real-time monitoring system for RUET's ETE department using high-speed data transmission protocols and JS dashboard.</p>
+                <div style="margin-top: 15px;">
+                    <span style="font-size: 0.7rem; background: var(--primary); padding: 3px 8px; border-radius: 5px;">IoT</span>
+                    <span style="font-size: 0.7rem; background: var(--secondary); padding: 3px 8px; border-radius: 5px;">TCP/IP</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-bolt" style="font-size: 2rem; color: var(--primary);"></i>
+                <h3 style="margin-top: 15px;">Automated Power Grid</h3>
+                <p>A simulation-based project on smart energy distribution that optimizes power flow and reduces wastage using microcontrollers.</p>
+                <div style="margin-top: 15px;">
+                    <span style="font-size: 0.7rem; background: var(--primary); padding: 3px 8px; border-radius: 5px;">Proteus</span>
+                    <span style="font-size: 0.7rem; background: var(--secondary); padding: 3px 8px; border-radius: 5px;">Embedded C</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-network-wired" style="font-size: 2rem; color: var(--primary);"></i>
+                <h3 style="margin-top: 15px;">Signal Filter Prototype</h3>
+                <p>Developed a digital signal processing algorithm that filters noise from low-frequency communication signals for better clarity.</p>
+                <div style="margin-top: 15px;">
+                    <span style="font-size: 0.7rem; background: var(--primary); padding: 3px 8px; border-radius: 5px;">MATLAB</span>
+                    <span style="font-size: 0.7rem; background: var(--secondary); padding: 3px 8px; border-radius: 5px;">DSP</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-database" style="font-size: 2rem; color: var(--primary);"></i>
+                <h3 style="margin-top: 15px;">RUET Resource Vault</h3>
+                <p>A lightweight, repository-style web portal for RUET students to access academic materials with an optimized search catalog.</p>
+                <div style="margin-top: 15px;">
+                    <span style="font-size: 0.7rem; background: var(--primary); padding: 3px 8px; border-radius: 5px;">HTML/CSS</span>
+                    <span style="font-size: 0.7rem; background: var(--secondary); padding: 3px 8px; border-radius: 5px;">JavaScript</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
